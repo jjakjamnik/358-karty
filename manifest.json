@@ -1,0 +1,9 @@
+{
+  "name": "358 – Karciana Klasyka",
+  "short_name": "358 Karty",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#063b2d",
+  "theme_color": "#073b2c",
+  "icons": [{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
